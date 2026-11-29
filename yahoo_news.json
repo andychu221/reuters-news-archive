@@ -1,9 +1,9 @@
 {
-  "last_updated": "2026-11-29T19:36:01.681Z",
+  "last_updated": "2026-11-29T20:13:42.153Z",
   "total_news_count": 2133,
   "news": [
     {
-      "Ticker": "AAPL",
+      "Ticker": "MSFT, GOOGL, AMZN, AAPL",
       "Date": "2026-11-30",
       "Time": "03:17:00",
       "Source": "Yahoo Finance",
@@ -13,7 +13,7 @@
       "Language": "en"
     },
     {
-      "Ticker": "INTC",
+      "Ticker": "MSFT, INTC",
       "Date": "2026-11-30",
       "Time": "03:11:41",
       "Source": "Yahoo Finance",
