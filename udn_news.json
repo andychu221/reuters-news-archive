@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-19T19:04:06.514Z",
-  "total_news_count": 663,
+  "last_updated": "2026-12-19T20:04:23.624Z",
+  "total_news_count": 661,
   "news": [
     {
       "Ticker": "2330.TW",
@@ -8466,34 +8466,6 @@
       "AI_Summary": "• 11月19日期交所夜盤行情顯示，台指期、小台指期、微台指期均下跌。\n• 電子期、半導體30指數期、臺灣中型100期貨、元大台灣50ETF期貨均下跌。\n• 聯電期貨、台積電期貨也呈現下跌。\n• 美國道瓊期貨、那斯達克100期貨、費城半導體期貨均大幅下跌。",
       "Keywords": "期貨行情, 台指期, 費半期貨, 聯電期貨, 台積電期貨",
       "Related_Score": 3,
-      "Sentiment_Score": -1
-    },
-    {
-      "Ticker": "2330.TW",
-      "Date": "2026-11-20",
-      "Time": "03:42:00",
-      "Source": "經濟日報",
-      "Title": "大摩看多台積電 目標價3,088元、點名三大利多",
-      "URL": "https://money.udn.com/money/story/5607/9890114?from=edn_search_result",
-      "Content": "經濟日報 記 ...",
-      "Language": "zh",
-      "AI_Summary": "• 摩根士丹利重申台積電3,088元目標價及「優於大盤」評等，點名漲價、高市占、英特爾委外需求增加等三大潛在利多。\n• 台積電對AI長期大趨勢充滿信心，美國擴產計畫不變，明年2奈米產能目標增加一倍。\n• 公司持續評估下一座美國晶圓廠選址，並與特斯拉就TeraFab合作進行討論。\n• 預估台積電EPS將持續成長，2028年達189.81元。",
-      "Keywords": "台積電, 大摩, 目標價, AI趨勢, 擴產計畫",
-      "Related_Score": 5,
-      "Sentiment_Score": 2
-    },
-    {
-      "Ticker": "2330.TW",
-      "Date": "2026-11-20",
-      "Time": "03:41:00",
-      "Source": "經濟日報",
-      "Title": "英特爾 18A 先進製程拿下長單 業界解讀分食台積電訂單",
-      "URL": "https://money.udn.com/money/story/5612/9890120?from=edn_search_result",
-      "Content": "經濟日報 記者李 ...",
-      "Language": "zh",
-      "AI_Summary": "• 英特爾執行長透露，旗下18A製程已與首家外部客戶簽約五年，業界解讀為英特爾開始分食台積電先進製程訂單。\n• 業界推估，該客戶可能是大型雲端服務供應商（CSP）的自研AI晶片或高速運算（HPC）晶片。\n• 亞馬遜、微軟和Google因難以從台積電取得足夠產能，可能向其他晶圓廠爭取部分產能。\n• 英特爾18A製程效能提升，有助於降低功耗。",
-      "Keywords": "英特爾, 18A製程, 台積電訂單, CSP, HPC",
-      "Related_Score": 5,
       "Sentiment_Score": -1
     }
   ]
