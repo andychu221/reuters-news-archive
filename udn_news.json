@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-19T23:04:08.385Z",
-  "total_news_count": 659,
+  "last_updated": "2026-12-20T00:04:23.684Z",
+  "total_news_count": 658,
   "news": [
     {
       "Ticker": "2330.TW",
@@ -8425,20 +8425,6 @@
       "Keywords": "台積電, AI晶片股, 晶圓代工, 市場領導者, 長期投資",
       "Related_Score": 5,
       "Sentiment_Score": 2
-    },
-    {
-      "Ticker": "2330.TW",
-      "Date": "2026-11-20",
-      "Time": "08:00:00",
-      "Source": "經濟日報",
-      "Title": "美媒：台積電暫停中國16奈米以下訂單　替代輝達晶片研發受阻",
-      "URL": "https://money.udn.com/money/story/5599/9890458?from=edn_search_result",
-      "Content": "中央社 記者張欣瑜 ...",
-      "Language": "zh",
-      "AI_Summary": "• 美國商務部先進晶片出口管制新規生效，路透社引述知情人士指出，台積電暫停部分中國客戶16奈米及以下先進製程訂單。\n• 受影響中國客戶原則上只能使用28奈米及40奈米製程，且晶片不得使用高頻寬記憶體（HBM）或先進封裝技術。\n• 此舉可能限縮中國企業製造高效能AI處理器的管道，影響其開發輝達替代產品。\n• 台積電已要求對客戶的營運所在地、母公司等進行更嚴格的審查。",
-      "Keywords": "台積電, 美國出口管制, 先進製程, 中國晶片, 供應鏈限制",
-      "Related_Score": 5,
-      "Sentiment_Score": -1
     }
   ]
 }
