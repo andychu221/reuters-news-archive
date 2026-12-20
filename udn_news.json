@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-20T00:04:23.684Z",
-  "total_news_count": 658,
+  "last_updated": "2026-12-20T01:04:16.081Z",
+  "total_news_count": 656,
   "news": [
     {
       "Ticker": "2330.TW",
@@ -8397,34 +8397,6 @@
       "Keywords": "台股重挫, 台積電, 2000元關卡, AI股賣壓, 市場修正",
       "Related_Score": 4,
       "Sentiment_Score": -1
-    },
-    {
-      "Ticker": "2303.TW",
-      "Date": "2026-11-20",
-      "Time": "08:39:00",
-      "Source": "經濟日報",
-      "Title": "11月20日盤前／AMD 執行長賣股 AI 疑慮未除 多看少做先求穩",
-      "URL": "https://money.udn.com/money/story/5607/9890492?from=edn_search_result",
-      "Content": "經濟日報 統一證券\n\n昨日 ...",
-      "Language": "zh",
-      "AI_Summary": "• Fed偏鷹態度、輝達股價走弱衝擊投資信心，台股熱門電子股出現違約交割，引發多殺多賣壓。\n• AMD執行長賣股加深市場對AI疑慮，美股四大指數皆墨。\n• 國際能源署警告AI資料中心投資恐讓全球電網不堪負荷。\n• 金管會祭出「有條件禁空令」，壓縮空方操作空間，但建議多看少做，靜待止穩訊號。",
-      "Keywords": "AI疑慮, 違約交割, 禁空令, 市場修正, 觀望策略",
-      "Related_Score": 4,
-      "Sentiment_Score": -1
-    },
-    {
-      "Ticker": "2330.TW",
-      "Date": "2026-11-20",
-      "Time": "08:36:00",
-      "Source": "經濟日報",
-      "Title": "如果AI晶片股只能選一檔？美媒不推輝達只看好台積電理由曝",
-      "URL": "https://money.udn.com/money/story/123398/9890488?from=edn_search_result",
-      "Content": "聯合報 編譯周辰陽／即時 ...",
-      "Language": "zh",
-      "AI_Summary": "• 美媒《The Motley Fool》分析師認為，若只能買進一檔AI晶片股並持有到2030年，看好台積電的獨特優勢。\n• 台積電在全球晶圓代工市場市占率約73%，在最先進處理器市場市占率高達90%，技術門檻高且良率佳。\n• 台積電營收與獲利均強勁成長，預測未來仍有龐大成長空間。\n• 分析師認為台積電股價近期修正，是逢低買進的好時機。",
-      "Keywords": "台積電, AI晶片股, 晶圓代工, 市場領導者, 長期投資",
-      "Related_Score": 5,
-      "Sentiment_Score": 2
     }
   ]
 }
