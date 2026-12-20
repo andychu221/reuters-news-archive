@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-20T03:03:54.929Z",
-  "total_news_count": 654,
+  "last_updated": "2026-12-20T04:03:43.371Z",
+  "total_news_count": 652,
   "news": [
     {
       "Ticker": "2330.TW",
@@ -8341,34 +8341,6 @@
       "Keywords": "台積電, 美國出口管制, BIS規範, 中國客戶, 法令遵循",
       "Related_Score": 5,
       "Sentiment_Score": 0
-    },
-    {
-      "Ticker": "2330.TW",
-      "Date": "2026-11-20",
-      "Time": "11:09:00",
-      "Source": "經濟日報",
-      "Title": "台積電破2,000元關卡 多重因素衝擊禁空令雙面刃",
-      "URL": "https://money.udn.com/money/story/5607/9890812?from=edn_search_result",
-      "Content": "經濟日報 記者 ...",
-      "Language": "zh",
-      "AI_Summary": "• 台積電盤中跌破2000元關卡，最低來到1990元，市值降至51.86兆元。\n• 法人觀察，國際多重因素衝擊，包括美國出口管制升級、AI基礎建設投資放緩疑慮、輝達管理層震盪。\n• 金管會「有條件禁空令」降低市場流動性，引發市場心理疑慮。\n• 台積電20日收盤跌幅約3.45%，未觸發平盤下禁空名單，但借券賣出上限降至1%將限制外資放空額度。",
-      "Keywords": "台積電, 2000元關卡, 禁空令, 市場疑慮, 股價修正",
-      "Related_Score": 4,
-      "Sentiment_Score": -1
-    },
-    {
-      "Ticker": "2330.TW",
-      "Date": "2026-11-20",
-      "Time": "11:07:00",
-      "Source": "經濟日報",
-      "Title": "台積電盤中失守2000元關卡　創7個月來新低",
-      "URL": "https://money.udn.com/money/story/5612/9890810?from=edn_search_result",
-      "Content": "中央社 ...",
-      "Language": "zh",
-      "AI_Summary": "• 台積電盤中跌破2000元關卡，滑落至1990元，創今年4月13日以來新低。\n• 受美股下跌、輝達執行長辭職、美國限制晶片出口等因素影響，全球股市重創。\n• 台積電在外資不斷賣超下，股價急遽回檔，市值縮水2.85兆元。\n• 台積電自10月高點以來已下跌23.17%。",
-      "Keywords": "台積電, 股價破底, 市場重挫, 外資賣超, 價值修正",
-      "Related_Score": 4,
-      "Sentiment_Score": -1
     }
   ]
 }
