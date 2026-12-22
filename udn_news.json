@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-22T18:03:30.038Z",
-  "total_news_count": 683,
+  "last_updated": "2026-12-22T19:03:14.041Z",
+  "total_news_count": 682,
   "news": [
     {
       "Ticker": "2330.TW",
@@ -8765,20 +8765,6 @@
       "Keywords": "台指期, 台積電期貨, 限空措施, AI產業, 市場觀望",
       "Related_Score": 5,
       "Sentiment_Score": -1
-    },
-    {
-      "Ticker": "2330.TW",
-      "Date": "2026-11-23",
-      "Time": "02:55:00",
-      "Source": "經濟日報",
-      "Title": "台電將砸千億投資輸變電計畫 台積電1奈米用電穩了",
-      "URL": "https://money.udn.com/money/story/5612/9895276?from=edn_search_result",
-      "Content": "經濟日報 記者江睿 ...",
-      "Language": "zh",
-      "AI_Summary": "• 台電規劃投入1,096億元投資輸變電計畫，以穩固大台南科學園區用電，支撐台積電（2330）1奈米製程發展。\n• 大台南科學園區用電量估計800萬瓩，用電密度高居世界第一。\n• 台電將新建南特及沙科變電所，興建345kV興達-南科線，打造電力高速公路。\n• 規劃電廠直供園區大型建設，預計2026至2033年陸續完工。",
-      "Keywords": "電力基礎建設, 台積電, 1奈米製程, 大台南科學園區, 用電穩定",
-      "Related_Score": 4,
-      "Sentiment_Score": 1
     }
   ]
 }
