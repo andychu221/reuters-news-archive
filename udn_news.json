@@ -1,7 +1,17 @@
 {
-  "last_updated": "2026-12-25T03:03:33.562Z",
+  "last_updated": "2026-12-25T05:03:46.553Z",
   "total_news_count": 690,
   "news": [
+    {
+      "Ticker": "2330.TW",
+      "Date": "2026-12-25",
+      "Time": "11:51:00",
+      "Source": "經濟日報",
+      "Title": "「女股神」大舉加碼台積電 近日至少砸近2,000萬美元 輝達持股幾腰斬",
+      "URL": "https://money.udn.com/money/story/123398/9961969?from=edn_search_result",
+      "Content": "經濟日報 編譯劉忠勇／綜合外電\n\nAI重點 伍德旗下ARK近兩次加碼台積電ADR，合計砸近2,000萬美元。 同期間ARKK大砍輝達持股46.2%，持股幾乎腰斬。 ARKK多數個股同步小幅減碼，疑為因應資金流出調整配置。",
+      "Language": "zh"
+    },
     {
       "Ticker": "2330.TW",
       "Date": "2026-12-25",
@@ -8995,16 +9005,6 @@
       "Keywords": "指數重挫, ETF成交量, 零股交易, 資金流向, 盤勢分析",
       "Related_Score": 3,
       "Sentiment_Score": -2
-    },
-    {
-      "Ticker": "3443.TW",
-      "Date": "2026-11-25",
-      "Time": "12:59:00",
-      "Source": "經濟日報",
-      "Title": "千金股多空大亂鬥！股后川湖逆勢觸及年線、健策閃紅燈 創意再摜跌停",
-      "URL": "https://money.udn.com/money/story/5607/9900898?from=edn_search_result",
-      "Content": "經濟日報 記者李慧蘭／台北即時報導\n\nAI重點 台股25日重挫逾3,400點，千金股明顯多空分歧。 創意連日急跌遭分盤處置，股后寶座再度易主。 川湖、健策與部分AI供應鏈逆勢走強成盤面亮點。",
-      "Language": "zh"
     }
   ]
 }
