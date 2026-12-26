@@ -1,6 +1,6 @@
 {
-  "last_updated": "2026-12-26T04:03:32.116Z",
-  "total_news_count": 674,
+  "last_updated": "2026-12-26T05:03:34.875Z",
+  "total_news_count": 672,
   "news": [
     {
       "Ticker": "2454.TW",
@@ -8773,34 +8773,6 @@
       "Keywords": "ETF成交量, 個股成交, 零股交易, 資金流向, 盤勢動態",
       "Related_Score": 3,
       "Sentiment_Score": 0
-    },
-    {
-      "Ticker": "2330.TW",
-      "Date": "2026-11-26",
-      "Time": "12:30:00",
-      "Source": "經濟日報",
-      "Title": "AI推升晶片投資布局　川普將出席台積電亞利桑那州新廠動土典禮",
-      "URL": "https://money.udn.com/money/story/5599/9903302?from=edn_search_result",
-      "Content": "中央社 華盛頓 ...",
-      "Language": "zh",
-      "AI_Summary": "• 美國總統川普將於12月4日出席台積電亞利桑那州新廠動土典禮並發表演說。\n• 川普將出席台積電擴廠典禮，顯示美國對AI產業成長的重視。\n• 輝達執行長黃仁勳將於12月3日出席美國國會聽證會作證。\n• 台積電在亞利桑那州擴大投資，總承諾投資額達2,650億美元，以因應AI晶片需求。\n• 美國透過擴大本土生產，應對供應鏈脆弱性，台積電的投資規模持續擴大。",
-      "Keywords": "AI產業, 美國設廠, 擴廠典禮, 供應鏈韌性, 科技政策",
-      "Related_Score": 5,
-      "Sentiment_Score": 1
-    },
-    {
-      "Ticker": "2330.TW",
-      "Date": "2026-11-26",
-      "Time": "12:21:00",
-      "Source": "經濟日報",
-      "Title": "301關稅15%不疊加、ART與台積電　政院關鍵問答一次看",
-      "URL": "https://money.udn.com/money/story/7307/9903288?from=edn_search_result",
-      "Content": "中 ...",
-      "Language": "zh",
-      "AI_Summary": "• 美國公布「結構性產能過剩301調查報告」，對台灣建議稅率為15%不疊加最惠國關稅。\n• 行政院副院長鄭麗君說明，此結果回歸今年初簽署的對等貿易協定（ART）內容。\n• 台灣的建議稅率為15%不疊加MFN及強迫勞動關稅10%，級別最低，與日、韓、歐盟相同。\n• 調查結果出爐後，企業界鬆了一口氣，認為台灣的優勢仍然存在。\n• ART與MOU無需重新簽署，台美共識不變。",
-      "Keywords": "關稅調查, 貿易協定, 關稅稅率, 產業影響, 國際貿易",
-      "Related_Score": 3,
-      "Sentiment_Score": 1
     }
   ]
 }
